@@ -87,7 +87,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apipark Agentic Access](https://apis.io/agentic-access/apipark/apipark-agentic-access/)
+- [APIPark Agentic Access](https://apis.io/agentic-access/apipark/apipark-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -100,8 +100,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Apipark Ai Model Structure](https://apis.io/json-structure/apipark/apipark-ai-model-structure/)
-- [Apipark Service Structure](https://apis.io/json-structure/apipark/apipark-service-structure/)
+- [APIPark Ai Model Structure](https://apis.io/json-structure/apipark/apipark-ai-model-structure/)
+- [APIPark Service Structure](https://apis.io/json-structure/apipark/apipark-service-structure/)
 
 #### JSON-LD (1)
 
@@ -119,8 +119,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Apipark Ai Model Example](https://apis.io/examples/apipark/apipark-ai-model-example/)
-- [Apipark Service Example](https://apis.io/examples/apipark/apipark-service-example/)
+- [APIPark Ai Model Example](https://apis.io/examples/apipark/apipark-ai-model-example/)
+- [APIPark Service Example](https://apis.io/examples/apipark/apipark-service-example/)
 
 #### Collections (4)
 
@@ -131,36 +131,37 @@ Postman and Open Collection request collections.
 - [APIPark AI Models Subscriptions API](https://apis.io/collections/apipark/open-apipark-subscriptions-api/)
 - [APIPark AI Models Teams API](https://apis.io/collections/apipark/open-apipark-teams-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [APIPark — jsonschema rules](https://apis.io/rules/apipark/apipark-jsonschema-spectral-rules/)
+- [APIPark API Rules](https://apis.io/rules/apipark/apipark-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apipark Authentication](https://apis.io/security/apipark/apipark-authentication/)
-- [Apipark Domain Security](https://apis.io/security/apipark/apipark-domain-security/)
+- [APIPark Authentication](https://apis.io/security/apipark/apipark-authentication/)
+- [APIPark Domain Security](https://apis.io/security/apipark/apipark-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Apipark Plans Pricing](https://apis.io/plans/apipark/apipark-plans-pricing/)
+- [APIPark Plans Pricing](https://apis.io/plans/apipark/apipark-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apipark Rate Limits](https://apis.io/rate-limits/apipark/apipark-rate-limits/)
+- [APIPark Rate Limits](https://apis.io/rate-limits/apipark/apipark-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apipark Finops](https://apis.io/finops/apipark/apipark-finops/)
+- [APIPark Finops](https://apis.io/finops/apipark/apipark-finops/)
 
 ## Where to find this API
 
@@ -168,13 +169,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://apipark.com/)
 - [Documentation](https://docs.apipark.com/docs/overview)
+- [Getting started](https://docs.apipark.com/docs/1.1-beta/quick)
 - [Changelog](https://docs.apipark.com/docs/release)
 - [Blog](https://apipark.com/blog)
 - [GitHub](https://github.com/APIParkLab)
 
 ## API Evangelist rating
 
-**Kin Score 30.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.9** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -185,7 +187,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 23.8 |
 | Access clarity | 7.9 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 23.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -208,6 +210,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
 
